@@ -1,0 +1,1 @@
+Who needs an index page? Click the links on the sidebar instead.
