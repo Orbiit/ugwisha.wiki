@@ -12,7 +12,9 @@ Apps have to call `UgwishaExtensions.register` with an object containing some in
 - `id` contains the ID of the app; it shouldn't collide with any other ID; it can be any string
 - `wrapper` is an HTML element that gets added to the DOM when the app is selected
 - `name` is the display name of the app
+- `url` is the URL of the extension
 - `icon` (optional) is an image URL which gets cached offline
+- `styles` (optional) is the path to a CSS file that can be added along with the app
 - `sources` (optional) is an array of additional URLs that should be cached offline
 - `beforeAdd`, `afterAdd`, `beforeRemove`, `afterRemove` (all optional) are fired when the corresponding events happen to the wrapper
 
