@@ -19,3 +19,20 @@ Apps have to call `UgwishaExtensions.register` with an object containing some in
 - `beforeAdd`, `afterAdd`, `beforeRemove`, `afterRemove` (all optional) are fired when the corresponding events happen to the wrapper
 
 Apps have access to everything Ugwisha has access to, such as the DOM. With great power comes great responsibility.
+
+# Example extension code
+
+```js
+UgwishaExtensions.register((() => {
+  const wrapper = document.createElement('div');
+  wrapper.innerHTML = `<p>Hello world!</p>`;
+
+  return {
+    id: 'demo-extension',
+    wrapper: wrapper,
+    name: 'Demo',
+    icon: './path/to/icon.svg',
+    url: 'https://example.com/path/of/demo.js'
+  };
+})());
+```
