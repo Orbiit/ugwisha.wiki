@@ -1,3 +1,5 @@
+**I rewrote `dom.js` so the following is no longer relevant.**
+
 (`dom.js` doesn't really have a name; I usually just copypaste the code and change a few things, oof)
 
 `createElement` takes in the `tag` name and an optional `data` object.
